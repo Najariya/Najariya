@@ -63,10 +63,17 @@ I do not want every experiment to pretend it is "public good." A repo belongs in
 | --- | --- |
 | [FullSnap Extension](https://github.com/Najariya/fullsnap-extension) | A privacy-first local Chrome extension for full-page screenshots, annotation, redaction, and export. |
 
+### Active Private Work (Preparing for Open Source)
+
+| Project | Current State |
+| --- | --- |
+| **Casebook** (`v1.1.1`) | A local-first, BYOK-AI workbench for a paediatric surgical practice (encrypted SQLite, 1-click OT dictation, Disease Research Bench, 2D anatomy sketchpad, read-only Pre-Op Brief). Currently private in active clinic use; [read the visual engineering trail](updates/2026-12-17-casebook-local-first-engineering.md). |
+
 Older public prototypes are archived when they no longer represent the active direction. Some serious product work stays private until it is useful, documented, and safe to share.
 
 ## Latest Updates
 
+- [2026-12-17: Casebook — building a local-first surgical workbench with cross-family AI](updates/2026-12-17-casebook-local-first-engineering.md)
 - [2026-06-04: FullSnap becomes the main public-good repo](updates/2026-06-04-fullsnap-public-repo-upgrade.md)
 - [2026-06-03: GitHub profile refresh](updates/2026-06-03-github-profile-refresh.md)
 
