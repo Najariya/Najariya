@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" role="img" aria-label="A Mac Studio and a Mac mini at home, a second Mac mini outside home and a MacBook Air on the move, joined by Tailscale into one private network" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <rect width="760" height="330" rx="14" fill="#F4F1E8"/>
+  <rect x="24" y="24" width="250" height="282" rx="14" fill="#fff" stroke="#6b6a62" stroke-width="2" stroke-dasharray="7 6"/>
+  <text x="42" y="52" font-size="15" fill="#55544d">At home</text>
+  <g stroke="#141414" stroke-width="3">
+    <path d="M236 110L330 148M236 234L330 182M524 110L430 148M524 234L430 182" fill="none" stroke-dasharray="3 8" stroke-linecap="round"/>
+    <rect x="62" y="78" width="174" height="64" rx="10" fill="#e4dbf5"/>
+    <rect x="62" y="202" width="174" height="64" rx="10" fill="#d6e8ee"/>
+    <rect x="524" y="78" width="212" height="64" rx="10" fill="#d6e8ee"/>
+    <rect x="524" y="202" width="212" height="64" rx="10" fill="#ffe3a3"/>
+    <rect x="312" y="130" width="136" height="70" rx="12" fill="#141414"/>
+  </g>
+  <g text-anchor="middle" fill="#141414">
+    <text x="149" y="106" font-size="18" font-weight="700">Mac Studio</text><text x="149" y="128" font-size="14">runs the AI models</text>
+    <text x="149" y="230" font-size="18" font-weight="700">Mac mini</text><text x="149" y="252" font-size="14">agents, jobs, tests</text>
+    <text x="630" y="106" font-size="18" font-weight="700">Second Mac mini</text><text x="630" y="128" font-size="14">outside my home</text>
+    <text x="630" y="230" font-size="18" font-weight="700">MacBook Air</text><text x="630" y="252" font-size="14">travels with me</text>
+    <text x="380" y="162" font-size="19" font-weight="700" fill="#fff">Tailscale</text><text x="380" y="184" font-size="14" fill="#fff">private network</text>
+  </g>
+</svg>

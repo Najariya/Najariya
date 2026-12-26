@@ -67,12 +67,23 @@ I do not want every experiment to pretend it is "public good." A repo belongs in
 
 | Project | Current State |
 | --- | --- |
-| **Casebook** (`v1.1.1`) | A local-first, BYOK-AI workbench for a paediatric surgical practice (encrypted SQLite, 1-click OT dictation, Disease Research Bench, 2D anatomy sketchpad, read-only Pre-Op Brief). Currently private in active clinic use; [read the visual engineering trail](updates/2026-12-17-casebook-local-first-engineering.md). |
+| **Casebook** | Software that keeps a doctor's cases in one place, for any medical practitioner. My uncle, a paediatric surgeon, is its first user. Records stay on the doctor's own computer. AI only drafts, and the doctor checks and signs. The code is private for now. [Read the story and eight lessons about working with AI](https://naveenagrawal.in/labs/casebook), or the [engineering notes](updates/2026-12-17-casebook-local-first-engineering.md). |
 
 Older public prototypes are archived when they no longer represent the active direction. Some serious product work stays private until it is useful, documented, and safe to share.
 
+## My Set-Up: Four Macs, One Private Network
+
+<p align="center">
+  <img src="assets/four-macs.svg" alt="A Mac Studio and a Mac mini at home, a second Mac mini outside home and a MacBook Air on the move, joined by Tailscale" width="760" />
+</p>
+
+I sit at one Mac and work on all four. **Tailscale** joins them into one private network, and **SSH** lets me open one Mac from another and give it work. I do not come from a technical background. AI has really speeded up my learning, and I learnt this by doing.
+
+Do it yourself: [a step-by-step guide, with a check after every step](https://naveenagrawal.in/labs/connect-your-computers).
+
 ## Latest Updates
 
+- [2026-12-26: Four Macs, one private network](updates/2026-12-26-four-macs-one-private-network.md)
 - [2026-12-17: Casebook — building a local-first surgical workbench with cross-family AI](updates/2026-12-17-casebook-local-first-engineering.md)
 - [2026-06-04: FullSnap becomes the main public-good repo](updates/2026-06-04-fullsnap-public-repo-upgrade.md)
 - [2026-06-03: GitHub profile refresh](updates/2026-06-03-github-profile-refresh.md)
