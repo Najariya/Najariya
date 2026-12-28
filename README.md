@@ -61,6 +61,7 @@ I do not want every experiment to pretend it is "public good." A repo belongs in
 
 | Project | Why It Exists |
 | --- | --- |
+| [Home Pulse](https://github.com/Najariya/home-pulse-public) | A self-hosted home network monitor, visual hardware topology map, and AdGuard Home DNS shield with a Hardware OLED Pixel UI, HaGeZi Multi LIGHT (100,900+ rules) browser, and a [subscribeable custom blocklist](https://raw.githubusercontent.com/Najariya/home-pulse-public/main/lists/custom-blocklist.txt). [Project page](https://najariya.github.io/home-pulse-public/) · [Build story](https://naveenagrawal.in/labs/home-security). |
 | [FullSnap Extension](https://github.com/Najariya/fullsnap-extension) | A privacy-first local Chrome extension for full-page screenshots, annotation, redaction, and export. |
 
 ### Active Private Work (Preparing for Open Source)
